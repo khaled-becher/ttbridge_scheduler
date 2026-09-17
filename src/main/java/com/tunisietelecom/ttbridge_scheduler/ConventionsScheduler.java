@@ -16,7 +16,7 @@ public class ConventionsScheduler {
         String sql = """
             UPDATE conventions
             SET active = FALSE
-            WHERE endDate <= CURRENT_DATE
+            WHERE end_date <= CURRENT_DATE
               AND active = TRUE
         """;
 
